@@ -26,7 +26,7 @@ className="bg-gradient-to-r from-pink-300 via-slate-500 to-purple-500 bg-clip-te
        whileInView={{opacity:1,x:0}}
        initial={{opacity:0,x:100}}
        transition={{duration:1}} className="w-full max-w-xl lg:w-3/4">
-      <a className="mb-10 font-semibold " href="https://drive.google.com/file/d/1GIPsOfgh0OMA9SUrPoAQlXXgit52KU8G/view?usp=drivesdk" target="_blank">View Resume</a>
+      <a className="mb-10 font-semibold " href="https://drive.google.com/file/d/1Fynz5Li1d8DPXeqxUvBdCVg8H2BICI_U/view?usp=drivesdk" target="_blank">View Resume</a>
         </motion.div>
       </div>
 </>
